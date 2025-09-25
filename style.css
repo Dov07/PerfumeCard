@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-size: 10px;
+}
+
+
+@media (min-width: 768px) {
+    .container {
+        width: 500px !important;
+        margin: 120px auto;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        /* align-items: stretch; */
+    }
+
+    /* .img-area {
+        height: 100%;
+        overflow: hidden;
+    } */
+
+    .img-area img {
+        border-top-left-radius: 1rem;
+        border-bottom-left-radius: 1rem;
+        border-top-right-radius: 0% !important;
+        width: 100%;
+        height: 100%;
+        /* object-fit: cover; */
+    }
+    .sc-area h2{
+        padding: 1rem !important;
+        font-size: 3.3rem !important;
+         line-height: 3rem !important;
+    }
+}
+
+body {
+    background-color: #F3EAE3;
+    font-family: 'Montserrat', 'sans-serif';
+}
+
+.container {
+    min-width: 25rem;
+    width: 25%;
+    height: auto;
+    margin: 120px auto;
+    border-radius: 10px;
+    background-color: #ffff;
+}
+
+.img-area {
+    padding: 0;
+    margin: 0;
+}
+
+.img-area img {
+    border-top-left-radius: 1rem;
+    border-top-right-radius: 1rem;
+}
+
+.sc-area {
+    padding: 2rem;
+    display: grid;
+    gap: 1.3rem;
+}
+
+.sc-area .text-perfume {
+    font-family: 'Montserrat', 'sans-serif';
+    letter-spacing: 0.3rem;
+    font-size: 0.9rem;
+    color: hsl(228, 12%, 48%);
+}
+
+.sc-area h2 {
+    font-family: 'Fraunces', 'sans-serif';
+    font-size: 2.4rem;
+    font-weight: 800;
+    line-height: 2.4rem;
+    color: hsl(212, 21%, 14%);
+}
+
+.sc-area .text-detail {
+    color: hsl(228, 12%, 48%);
+    font-size: 1.1rem;
+    line-height: 2.3ch;
+    font-weight: 500;
+}
+
+.price {
+    display: flex;
+    align-items: center;
+}
+
+.price p {
+    font-size: 2.5rem;
+    font-family: 'Fraunces', 'sans-serif';
+    font-weight: 900;
+    color: hsl(158, 36%, 37%);
+
+}
+
+.price span {
+    padding-left: 2rem;
+    text-decoration: line-through;
+    color: hsl(228, 12%, 48%);
+}
+
+.addBtn {
+
+    max-width: 100%;
+    color: white;
+    background-color: hsl(158, 36%, 37%);
+    border: none;
+    font-family: 'Montserrat', 'sans-serif';
+    font-size: 1rem;
+    font-weight: 700;
+    padding: 1.1rem;
+    border-radius: 0.5rem;
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    justify-content: center;
+}
+
+.addBtn img {
+    width: 1.1rem;
+}
+
+.addBtn:hover {
+    background-color: hsl(158, 42%, 18%);
+    cursor: pointer;
+}
